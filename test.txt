@@ -1,0 +1,9 @@
+a := b;
+a := b;
+a := b;
+a := not(a);
+a := not (b and c);
+a := not (b and c);
+a := not (b and c);
+a := not (b xor c);
+
